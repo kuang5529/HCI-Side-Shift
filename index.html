@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Side Shift — Spatial Audio Game</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+<header><span>SIDE SHIFT</span></header>
+<main>
+<section id="intro">
+<p class="eyebrow">STEREO AUDIO · 3 MINUTES</p>
+<h1>Side<br>Shift<span>.</span></h1>
+<p class="lede">You're alone in the corridor. Listen for footsteps.</p>
+<div class="instructions">
+<p>Put on stereo headphones. Footsteps can sound near, mid-distance or far. Respond as soon as you hear one.</p>
+<p><kbd>←</kbd> Left ear <kbd>→</kbd> Right ear</p>
+<p>Press the matching key as quickly and accurately as you can. Your flashlight follows your choice.</p>
+</div>
+<div class="actions"><button id="start">Begin session</button><button id="left">Test left ear</button><button id="right">Test right ear</button></div>
+<p id="audioStatus" role="status"></p>
+</section>
+<section id="game" hidden aria-label="Gameplay">
+<div class="reticle" aria-hidden="true">+</div>
+<div class="gamebar"><div id="cue" role="status"></div><p><kbd>←</kbd> Left &nbsp; <kbd>→</kbd> Right</p><button id="stop">End session</button><div id="clock" role="timer" aria-label="Time remaining" hidden>03:00</div></div>
+</section>
+<section id="results" hidden>
+<p class="eyebrow">SESSION REPORT</p><h2 id="resultTitle">Session complete</h2>
+<p id="summary"></p>
+<div id="metrics"></div>
+<div class="actions"><button id="download">Download trial CSV</button><button id="again">Back to instructions</button></div>
+<p class="muted">Lapses are correct responses at or above 500 ms. Wrong-side responses, anticipations and timeouts are logged separately.</p>
+</section>
+</main>
+<script src="game.js" defer></script>
+</body></html>
