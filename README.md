@@ -2,6 +2,10 @@
 
 Side Shift is a three-minute, first-person horror game for an HCI assignment. It adapts the Psychomotor Vigilance Task (PVT) into a left/right listening task. You stand at the center of a dark corridor and identify which side a footstep comes from.
 
+## Demo video
+
+[Watch the Side Shift gameplay demo on YouTube](https://youtu.be/BJwSO6uu8bk)
+
 ## Run locally
 
 1. Download the repository as a ZIP from **Code > Download ZIP**, or run:
