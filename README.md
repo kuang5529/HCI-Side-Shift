@@ -4,6 +4,8 @@ Side Shift is a three-minute, first-person horror game for an HCI assignment. It
 
 ## Demo video
 
+[![Side Shift gameplay demo thumbnail](https://i.ytimg.com/vi/BJwSO6uu8bk/hqdefault.jpg)](https://youtu.be/BJwSO6uu8bk)
+
 [Watch the Side Shift gameplay demo on YouTube](https://youtu.be/BJwSO6uu8bk)
 
 ## Run locally
